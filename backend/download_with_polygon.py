@@ -6,7 +6,7 @@ import pandas as pd
 from polygon import RESTClient
 from models import Session, Underlying, OptionChain, VolFactor
 
-API_KEY = os.getenv("wKAanxYzOqmW6pHTMpHsqpzDCQV9pG5d")  # 或者直接写 key
+API_KEY = "wKAanxYzOqmW6pHTMpHsqpzDCQV9pG5d" # 或者直接写 key
 client = RESTClient(API_KEY)
 db = Session()
 
